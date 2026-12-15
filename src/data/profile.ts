@@ -201,14 +201,14 @@ export const experience: ExperienceItem[] = [
     ],
   },
   {
-    org: 'Banner Health',
-    role: 'Patient-Facing Volunteer',
-    period: '2024 – Present',
-    meta: '175 hours',
+    org: 'Banner Desert Medical Center',
+    role: 'Volunteer, Tray Favors (patient meal service)',
+    period: 'Dec 2025 – Present',
+    meta: '',
     category: 'Clinical & Research',
     summary:
-      'Volunteer at one of the largest nonprofit health systems in the US, assisting patients and clinical staff across inpatient and outpatient departments.',
-    bullets: ['Built a front-desk data system that cut the time to log and retrieve patient information'],
+      'Weekly Wednesday evening shift supporting patient meal service in a hospital setting.',
+    bullets: [],
   },
   {
     org: 'Desert Kidney Associates',
@@ -411,7 +411,7 @@ export interface Stat {
 }
 
 export const stats: Stat[] = [
-  { value: 375, suffix: '+', label: 'Clinical hours' },
+  { value: 200, label: 'Shadowing hours' },
   { value: 2, label: 'Products shipped' },
   { value: 700, suffix: '+', label: 'Proteins modeled (BioPathML)' },
   { value: 1530, label: 'SAT (~99th pctl)' },

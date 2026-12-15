@@ -44,10 +44,10 @@ Built the site and backend for a bilingual AI phone assistant sold to solo contr
 
 ## Clinical
 
-### Banner Health — Patient-Facing Volunteer
-*2024 – Present · 175 hours*
+### Banner Desert Medical Center — Volunteer, Tray Favors (patient meal service)
+*Dec 2025 – Present*
 
-Assisted patients and clinical staff across inpatient and outpatient departments at one of the largest nonprofit health systems in the country. Built a front-desk data system that cut the time it took to log and retrieve patient information.
+Weekly Wednesday evening shift (4–8 PM) supporting patient meal service in a hospital setting.
 
 ---
 
