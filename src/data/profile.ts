@@ -25,6 +25,14 @@ export const profile = {
   availabilityNote: 'Open to internships & research collaborations',
 } as const;
 
+/** Purpose-specific résumés, served from public/resumes/. */
+export const resumeVariants = [
+  { label: 'Research lab', path: '/resumes/Dharsan-Kesavan-Resume-Research.pdf' },
+  { label: 'Computational', path: '/resumes/Dharsan-Kesavan-Resume-Computational.pdf' },
+  { label: 'Shadowing (1 page)', path: '/resumes/Dharsan-Kesavan-Resume-Shadowing-1pg.pdf' },
+  { label: 'Scholarship and service (1 page)', path: '/resumes/Dharsan-Kesavan-Resume-Scholarship.pdf' },
+] as const;
+
 export interface SocialLink {
   label: string;
   href: string;

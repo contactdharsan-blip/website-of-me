@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { motion } from 'motion/react';
 import { Copy, Check, Mail, ArrowUpRight, Download } from 'lucide-react';
-import { profile, socials } from '@/data/profile';
+import { profile, resumeVariants, socials } from '@/data/profile';
 import { SectionWrapper } from '@/components/primitives/SectionWrapper';
 import { GlassCard } from '@/components/primitives/GlassCard';
 import { SocialIcon } from '@/components/primitives/SocialIcon';
@@ -100,6 +100,19 @@ export function Contact() {
         >
           <Download className="h-3.5 w-3.5" /> Résumé (PDF)
         </a>
+        <nav aria-label="Résumé versions" className="flex flex-wrap justify-center gap-x-4 gap-y-1">
+          {resumeVariants.map((r) => (
+            <a
+              key={r.path}
+              href={r.path}
+              download
+              aria-label={`Download ${profile.name}'s ${r.label} résumé (PDF)`}
+              className="typo-caption transition-colors hover:text-primary-300"
+            >
+              {r.label}
+            </a>
+          ))}
+        </nav>
         <p className="typo-caption inline-flex items-center gap-1.5">
           Built with React, Tailwind & Motion
           <ArrowUpRight className="h-3.5 w-3.5" />
