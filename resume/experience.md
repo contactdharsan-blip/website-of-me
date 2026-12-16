@@ -52,7 +52,7 @@ Weekly Wednesday evening shift (4–8 PM) supporting patient meal service in a h
 ---
 
 ### Desert Kidney Associates — Physician Shadowing, Nephrology
-*2024 – 2026 · 60 hours*
+*2024 – Aug 2026 · 60 hours*
 
 Shadowed Dr. Prashant Kolar through inpatient rounds, outpatient consultations, and dialysis management. Followed chronic kidney disease staging, fluid and electrolyte management, and the way diabetes and hypertension end up as renal outcomes. Sat in on patient education about lifestyle change, which is where much of the disease course actually gets decided.
 

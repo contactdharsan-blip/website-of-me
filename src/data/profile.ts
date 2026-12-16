@@ -221,7 +221,7 @@ export const experience: ExperienceItem[] = [
   {
     org: 'Desert Kidney Associates',
     role: 'Physician Shadow — Nephrology',
-    period: '2024 – 2026',
+    period: '2024 – Aug 2026',
     meta: '60 hours',
     category: 'Clinical & Research',
     summary:
