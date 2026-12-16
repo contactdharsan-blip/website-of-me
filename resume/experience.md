@@ -110,6 +110,6 @@ Raised $7,000 for student meal programs and taught in the classrooms that money 
 ---
 
 ### Arizona Tamil School — Teaching Assistant
-*10+ years*
+*4 years teaching, 8 years as a student*
 
-Taught language and culture classes for a decade and coordinated the annual performances, from rehearsal scheduling through the night itself.
+Taught language and culture classes for four years, after eight years as a student there, and coordinated the annual performances, from rehearsal scheduling through the night itself.

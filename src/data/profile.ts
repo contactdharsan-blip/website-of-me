@@ -285,10 +285,10 @@ export const experience: ExperienceItem[] = [
     org: 'Arizona Tamil School',
     role: 'Teaching Assistant',
     period: '2016 – Present',
-    meta: '10 yrs',
+    meta: '4 yrs teaching, 8 as student',
     category: 'Leadership & Teaching',
     summary:
-      'Taught language and culture classes for a decade and coordinated the annual performances, from rehearsal scheduling through the night itself.',
+      'Taught language and culture classes for four years, after eight years as a student there, and coordinated the annual performances, from rehearsal scheduling through the night itself.',
     bullets: [],
   },
 ];
