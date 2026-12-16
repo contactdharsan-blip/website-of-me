@@ -222,7 +222,7 @@ export const experience: ExperienceItem[] = [
     org: 'Desert Kidney Associates',
     role: 'Physician Shadow — Nephrology',
     period: '2024 – 2026',
-    meta: '120 hours',
+    meta: '60 hours',
     category: 'Clinical & Research',
     summary:
       'Shadowed nephrologist Dr. Prashant Kolar through inpatient rounds, outpatient consults, and dialysis management — chronic kidney disease staging, fluid/electrolyte management, and the intersection of diabetes and hypertension with renal outcomes.',
@@ -419,7 +419,7 @@ export interface Stat {
 }
 
 export const stats: Stat[] = [
-  { value: 200, label: 'Shadowing hours' },
+  { value: 140, label: 'Shadowing hours' },
   { value: 2, label: 'Products shipped' },
   { value: 700, suffix: '+', label: 'Proteins modeled (BioPathML)' },
   { value: 1530, label: 'SAT (~99th pctl)' },

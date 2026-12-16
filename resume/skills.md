@@ -51,7 +51,7 @@
 
 - **Pharmacology** — drug mechanisms, receptor binding, ADME concepts, drug-drug interactions
 - **Bioinformatics databases** — PubChem, ChEMBL, Reactome, Open Targets, DGIdb, OpenFDA, RxNorm, DrugBank, PlantNet / Dr. Duke's phytochemical database
-- **Nephrology** — renal physiology, CKD staging, dialysis, fluid/electrolyte balance (120 shadowing hours)
+- **Nephrology** — renal physiology, CKD staging, dialysis, fluid/electrolyte balance (60 shadowing hours)
 - **Neuroscience** — neuroplasticity, Alzheimer's pathophysiology, non-pharmacological interventions
 - **Clinical research literacy** — literature review, effect size interpretation, neuroimaging evidence
 - **Agent-based modeling** — epidemiological state models, demographic calibration
