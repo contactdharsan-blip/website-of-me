@@ -167,7 +167,7 @@ export const experience: ExperienceItem[] = [
     org: 'VivaMed BioPharma',
     role: 'Paid Technical Intern',
     period: 'Sep 2026 – Present',
-    meta: '3 mos · Contract',
+    meta: '3 mos · Contract · about 270 hours',
     category: 'Software',
     summary:
       'Primary engineer on a computational screening platform for drug candidates — most of its screening engines, the scoring and red-team review stages, and the orchestration that runs them end to end, so each run yields a reproducible, provenance-tracked evidence dossier.',
