@@ -58,6 +58,11 @@ Shadowed Dr. Prashant Kolar through inpatient rounds, outpatient consultations, 
 
 ---
 
+### Dr. Deryl Lamb — Physician Shadowing
+*Dec 2026 – Present · 8 hours so far*
+
+---
+
 ### ROC Physical Therapy — Clinical Shadowing
 *2023 · 80 hours*
 

@@ -229,6 +229,15 @@ export const experience: ExperienceItem[] = [
     bullets: ['Sat in on the patient-education conversations — where much of the disease course actually gets decided'],
   },
   {
+    org: 'Dr. Deryl Lamb',
+    role: 'Physician Shadow',
+    period: 'Dec 2026 – Present',
+    meta: '8 hours so far',
+    category: 'Clinical & Research',
+    summary: 'Shadowing Dr. Deryl Lamb; ongoing.',
+    bullets: [],
+  },
+  {
     org: 'Physical Therapy',
     role: 'Clinical Shadow',
     period: '2023',
@@ -419,7 +428,7 @@ export interface Stat {
 }
 
 export const stats: Stat[] = [
-  { value: 140, label: 'Shadowing hours' },
+  { value: 148, label: 'Shadowing hours' },
   { value: 2, label: 'Products shipped' },
   { value: 700, suffix: '+', label: 'Proteins modeled (BioPathML)' },
   { value: 1530, label: 'SAT (~99th pctl)' },
